@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <title>Register Course</title>
+        <style>
+            body{
+                background-color: rgb(54, 43, 43);
+                text-align: center;
+            }
+            form{
+                margin: auto;
+                padding:20px;
+                width:40px;
+                background-color: #fff;
+                width: 600px;
+            }
+            input,select,button{
+                width:90%;
+                padding:10px;
+                margin:10px;
+
+            }
+            button{
+                background-color: #4CAF50;
+                color:white;
+                font-weight: bold;
+                font-size: medium;
+                cursor:pointer;
+            }
+            button:hover{
+                background-color: #104212;
+            }
+        </style>
+
+        
+    </head>
+    <body>
+        <h1 style="color: yellow;">Kickstart with an exciting course</h1>
+<form action="http://localhost:8080/courses/register" method="post">
+    <lable for="name">Enter your name:</lable>
+    <input type="text" name="name"id="name" required><br><br>
+    <lable for="email">Enter your emailID:</lable>
+    <input type="email" name="emailId" id="emailId" required pl><br><br>
+    <lable for="course">Choosea Course :</lable>
+    <select  name="courseName" id="course" required>
+        <option value="Java Essentials">Java Essentials</option>
+        <option value="Python for ML">Python for ML</option>
+        <option value="Spring Boot">Spring Boot</option>
+        <option value="Web Development">Web Development</option>
+        <option value="Testing">Testing</option>
+        <option value="Data Science">Data Science</option>
+        <option value="MySQL">MySQL</option>
+        <option value="App development">App Development</option>
+    </select><br><br>
+        <button type="submit">Submit</button>
+</form>
+    </body>
+</html>

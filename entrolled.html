@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <script src="myscript.js" type="text/javascript"></script>
+    </head>
+    <style>
+        td{
+            background-color: aliceblue;
+        }
+        body{
+            padding:50px;
+        }
+    </style>
+    <body style="background-color: rgb(226, 213, 192);">
+        <center><i><u><h2 style="color:bisque;background-color: black;" >Enrolled Student</h2></u></i></center>
+        <table border="1" align="center" style="background-color: black;">
+            <tr align="center" style="background-color: lightblue;">
+            <th width="100">ID</th>
+            <th width="200">Name</th>
+            <th width="200">Email</th>
+            <th width="200">Course Name</th>
+            </tr>
+            <tbody id="enrolledtable" align="center">
+
+            </tbody>
+
+        </table>
+        <script type="text/javascript">
+            window.onload=function(){
+                showEntrolledStudent();
+            }
+        </script>
+        </body>
+</html>
