@@ -1,6 +1,6 @@
 function showCourses(){
     
-    fetch("http://localhost:8080/courses")
+    fetch("https://course-registration-system-2-9y8w.onrender.com/courses")
     .then((response)=>response.json())
     .then((courses)=>{
              const dataTable=document.getElementById("coursetable")
@@ -16,7 +16,7 @@ function showCourses(){
 }
 function showEntrolledStudent(){
     
-    fetch("http://localhost:8080/courses/enrolled")
+    fetch("https://course-registration-system-2-9y8w.onrender.com/courses/enrolled")
     .then((response)=>response.json())
     .then((students)=>{
         const dataTable=document.getElementById("enrolledtable")
