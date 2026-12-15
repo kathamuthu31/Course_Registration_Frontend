@@ -3,7 +3,7 @@ function showCourses(){
     fetch("https://course-registration-system-2-9y8w.onrender.com/courses")
     .then((response)=>response.json())
     .then((courses)=>{
-             const dataTable=document.getElementById("coursetable")
+             const dataTable=document.getElementById("coursetable") 
              courses.forEach(course =>{
     var row=` <tr>
     <td>${course.courseId}</td>
